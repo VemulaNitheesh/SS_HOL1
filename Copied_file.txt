@@ -1,0 +1,5 @@
+Hi 
+this is main file used for softlink and hardlink
+ 
+this is modified using hardlink
+this is modified using softlink
